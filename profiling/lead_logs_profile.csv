@@ -1,0 +1,8 @@
+column_name,data_type,null_count,distinct_value_count,total_rows,percentage_populated
+id,int64,0,8,8,100.0
+lead_id,str,0,5,8,100.0
+source_category,str,0,2,8,100.0
+created_at,str,0,5,8,100.0
+preferred_location,str,0,3,8,100.0
+timezone_location,str,0,1,8,100.0
+current_status,str,0,5,8,100.0

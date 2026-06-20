@@ -1,0 +1,6 @@
+column_name,data_type,null_count,distinct_value_count,total_rows,percentage_populated
+id,int64,0,96,96,100.0
+user_referral_id,str,0,78,96,100.0
+source_transaction_id,str,79,17,96,17.71
+created_at,str,0,96,96,100.0
+is_reward_granted,bool,0,2,96,100.0

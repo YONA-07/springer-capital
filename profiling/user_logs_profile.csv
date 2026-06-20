@@ -1,0 +1,9 @@
+column_name,data_type,null_count,distinct_value_count,total_rows,percentage_populated
+id,int64,0,29,29,100.0
+user_id,str,0,9,29,100.0
+name,str,0,7,29,100.0
+phone_number,str,0,9,29,100.0
+homeclub,str,0,6,29,100.0
+timezone_homeclub,str,0,2,29,100.0
+membership_expired_date,str,0,9,29,100.0
+is_deleted,bool,0,2,29,100.0
